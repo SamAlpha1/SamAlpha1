@@ -1,45 +1,67 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="SamAlpha1 — security tooling, agent controls, and Web3 infrastructure">
+  <img src="./assets/profile-banner.svg" width="100%" alt="SamAlpha1 — security engineering, AI agent safety, and Web3 infrastructure">
 </p>
 
 <p align="center">
-  <a href="https://samalpha1.github.io/GitHubTrustAuditor/"><img src="https://img.shields.io/badge/LIVE_SECURITY_SCANNER-0969da?style=for-the-badge&logo=github" alt="Live security scanner"></a>
-  <a href="https://x.com/samalpha_"><img src="https://img.shields.io/badge/X-@samalpha__-111111?style=for-the-badge&logo=x" alt="X @samalpha_"></a>
+  <a href="https://samalpha1.github.io/GitHubTrustAuditor/"><img src="https://img.shields.io/badge/Live-GitHub_Trust_Auditor-0969da?style=for-the-badge&logo=github" alt="Live GitHub Trust Auditor"></a>
+  <a href="https://x.com/samalpha_"><img src="https://img.shields.io/badge/Follow-@samalpha__-111111?style=for-the-badge&logo=x" alt="X @samalpha_"></a>
 </p>
 
-## Security tooling with evidence, not guesswork
+# SamAlpha1
 
-I build defensive Python tools for repository security, agent-control boundaries, and Web3 infrastructure. The featured projects are designed around **read-only inspection**, **fail-closed behavior**, **deterministic output**, and **reproducible evidence**.
+I build practical developer tools across **security engineering, AI-agent safety, and Web3 infrastructure**. My focus is on software that is inspectable, reproducible, conservative with permissions, and useful in real workflows.
 
-## Featured work
+## Featured projects
 
-| Project | Purpose | Evidence |
+| Project | What it does | Start here |
 |---|---|---|
-| **[GitHub Trust Auditor](https://github.com/SamAlpha1/GitHubTrustAuditor)** | Audits public GitHub accounts and repositories without executing target code. | [Live scanner](https://samalpha1.github.io/GitHubTrustAuditor/) · CLI · GitHub Action · English/فارسی |
-| **[ActionCage](https://github.com/SamAlpha1/ActionCage)** | Deterministic policy firewall for tool calls: allow, review, or deny. | Fail-closed rules · hashed decisions · Python 3.11–3.13 CI |
-| **[ProvenanceLint](https://github.com/SamAlpha1/ProvenanceLint)** | Finds risky instruction surfaces and verifies integrity manifests. | Static checks · SARIF/JSON · Python 3.11–3.13 CI |
-| **[SideEffectMap](https://github.com/SamAlpha1/SideEffectMap)** | Records what a command actually changed on disk. | Before/after hashes · deterministic reports · Python 3.11–3.13 CI |
-| **[EVM Contract Inspector](https://github.com/SamAlpha1/EVMContractInspector)** | Read-only EVM bytecode, proxy, and contract inspection. | No wallet required · JSON output · standard-library Python |
-| **[RPC Health Monitor](https://github.com/SamAlpha1/RPCHealthMonitor)** | Measures EVM RPC latency, freshness, and availability. | Stale-block detection · non-zero failure exits · JSON output |
+| **[GitHub Trust Auditor](https://github.com/SamAlpha1/GitHubTrustAuditor)** | Defensive GitHub repository and account auditing for suspicious code, secret exposure, and wallet-security signals. | [Live scanner](https://samalpha1.github.io/GitHubTrustAuditor/) · CLI · GitHub Action |
+| **[ActionCage](https://github.com/SamAlpha1/ActionCage)** | Deterministic policy firewall that decides whether an AI-agent tool call is allowed, needs review, or must be denied. | [README and demo](https://github.com/SamAlpha1/ActionCage#readme) |
+| **[ProvenanceLint](https://github.com/SamAlpha1/ProvenanceLint)** | Static security checks and integrity manifests for agent instructions, skills, and MCP configuration. | [README and demo](https://github.com/SamAlpha1/ProvenanceLint#readme) |
+| **[SideEffectMap](https://github.com/SamAlpha1/SideEffectMap)** | Deterministic before/after filesystem snapshots that reveal what a command actually changed. | [README and demo](https://github.com/SamAlpha1/SideEffectMap#readme) |
+| **[EVM Contract Inspector](https://github.com/SamAlpha1/EVMContractInspector)** | Read-only EVM bytecode, proxy, and contract inspection with machine-readable output. | [Repository](https://github.com/SamAlpha1/EVMContractInspector) |
+| **[RPC Health Monitor](https://github.com/SamAlpha1/RPCHealthMonitor)** | Measures EVM JSON-RPC latency, block freshness, and endpoint availability. | [Repository](https://github.com/SamAlpha1/RPCHealthMonitor) |
+
+## Project portfolio
+
+### AI-agent and software supply-chain security
+- [ActionCage](https://github.com/SamAlpha1/ActionCage) — tool-call policy enforcement.
+- [ProvenanceLint](https://github.com/SamAlpha1/ProvenanceLint) — instruction and MCP configuration integrity.
+- [SideEffectMap](https://github.com/SamAlpha1/SideEffectMap) — filesystem side-effect auditing.
+
+### GitHub and developer security
+- [GitHubTrustAuditor](https://github.com/SamAlpha1/GitHubTrustAuditor) — repository trust and security analysis.
+- [Activity-Archive](https://github.com/SamAlpha1/Activity-Archive) · [Activity-Archive-V2](https://github.com/SamAlpha1/Activity-Archive-V2) — public activity archive experiments.
+
+### Web3 and blockchain tooling
+- [EVMContractInspector](https://github.com/SamAlpha1/EVMContractInspector) — read-only contract inspection.
+- [RPCHealthMonitor](https://github.com/SamAlpha1/RPCHealthMonitor) — RPC endpoint health.
+- [ArbitrageEngine](https://github.com/SamAlpha1/ArbitrageEngine) — cross-exchange spread research; dry-run only.
+- [WalletActivityReporter](https://github.com/SamAlpha1/WalletActivityReporter) — wallet activity reporting.
+- [CryptoPriceAlertCLI](https://github.com/SamAlpha1/CryptoPriceAlertCLI) — market alert CLI.
+- [EthereumFaucet](https://github.com/SamAlpha1/EthereumFaucet) · [eclipse-bridge](https://github.com/SamAlpha1/eclipse-bridge) · [sonic-transaction-runner](https://github.com/SamAlpha1/sonic-transaction-runner).
+
+### Infrastructure and ecosystem tools
+- [CryptoNodeToolkit](https://github.com/SamAlpha1/CryptoNodeToolkit) · [NodeHealthToolkit](https://github.com/SamAlpha1/NodeHealthToolkit) · [RivalzCLI](https://github.com/SamAlpha1/RivalzCLI).
+- [Swiss-tronik-Proxy-Deployer](https://github.com/SamAlpha1/Swiss-tronik-Proxy-Deployer) · [Swiss-tronik-NFT-Minter](https://github.com/SamAlpha1/Swiss-tronik-NFT-Minter).
+- [SamAlpha-Base-Creator](https://github.com/SamAlpha1/SamAlpha-Base-Creator) · [XGrowthIntelligence](https://github.com/SamAlpha1/XGrowthIntelligence).
 
 ## Engineering principles
 
-- Security-sensitive paths should fail safely.
-- Inspection tools should be read-only by default.
-- Results should include file-, line-, hash-, or state-level evidence.
-- Secrets belong outside source control.
-- Featured projects ship with documentation, tests, and GitHub Actions.
+- **Evidence over claims:** findings should be reproducible and explainable.
+- **Least privilege:** read-only by default; explicit boundaries for sensitive actions.
+- **Determinism:** stable output, bounded retries, and testable behavior.
+- **Honest scope:** research tools are labeled as such; no claim of guaranteed security or profitability.
+- **Open development:** issues, tests, and documented limitations are part of the product.
 
-## Focus
+## Technology
 
-`Python` · `GitHub Actions` · `Static Analysis` · `CLI Tooling` · `EVM / JSON-RPC` · `Security Automation`
+`Python` · `JavaScript` · `Solidity` · `GitHub Actions` · `Static Analysis` · `AI Agent Security` · `EVM / JSON-RPC`
 
 ## Connect
 
-For reproducible bug reports or feature ideas, open an issue in the relevant repository.
-
+- **GitHub:** [SamAlpha1](https://github.com/SamAlpha1)
 - **X:** [@samalpha_](https://x.com/samalpha_)
-- **Live project:** [GitHub Trust Auditor](https://samalpha1.github.io/GitHubTrustAuditor/)
-- **Profile:** [github.com/SamAlpha1](https://github.com/SamAlpha1)
+- **Live application:** [GitHub Trust Auditor](https://samalpha1.github.io/GitHubTrustAuditor/)
 
-<sub>Canonical projects and public history are maintained under <strong>SamAlpha1</strong>.</sub>
+<sub>Project status, limitations, and setup instructions are documented in each repository. Stars and usage are earned through useful software and community trust—not artificial activity.</sub>
