@@ -16,11 +16,18 @@ I build practical developer tools across **security engineering, AI-agent safety
 | Project | What it does | Start here |
 |---|---|---|
 | **[GitHub Trust Auditor](https://github.com/SamAlpha1/GitHubTrustAuditor)** | Defensive GitHub repository and account auditing with evidence, coverage reporting, and local repeat-audit comparisons. | [Live scanner](https://samalpha1.github.io/GitHubTrustAuditor/) · CLI · GitHub Action |
-| **[ActionCage](https://github.com/SamAlpha1/ActionCage)** | Deterministic policy firewall that decides whether an AI-agent tool call is allowed, needs review, or must be denied. | [README and demo](https://github.com/SamAlpha1/ActionCage#readme) |
+| **[ActionCage](https://github.com/SamAlpha1/ActionCage)** | Deterministic policy firewall that decides whether an AI-agent tool call is allowed, needs review, or must be denied; includes standalone policy validation for CI. | [README and demo](https://github.com/SamAlpha1/ActionCage#readme) |
 | **[ProvenanceLint](https://github.com/SamAlpha1/ProvenanceLint)** | Static security checks and integrity manifests for agent instructions, skills, and MCP configuration. | [README and demo](https://github.com/SamAlpha1/ProvenanceLint#readme) |
 | **[SideEffectMap](https://github.com/SamAlpha1/SideEffectMap)** | Deterministic before/after filesystem snapshots that reveal what a command actually changed. | [README and demo](https://github.com/SamAlpha1/SideEffectMap#readme) |
-| **[EVM Contract Inspector](https://github.com/SamAlpha1/EVMContractInspector)** | Read-only EVM bytecode, proxy, and contract inspection with machine-readable output. | [Repository](https://github.com/SamAlpha1/EVMContractInspector) |
-| **[RPC Health Monitor](https://github.com/SamAlpha1/RPCHealthMonitor)** | Measures EVM JSON-RPC latency, block freshness, and endpoint availability. | [Repository](https://github.com/SamAlpha1/RPCHealthMonitor) |
+| **[EVM Contract Inspector](https://github.com/SamAlpha1/EVMContractInspector)** | Read-only EVM bytecode and proxy inspection, including optional SHA-256 pin verification and machine-readable output. | [Repository](https://github.com/SamAlpha1/EVMContractInspector) |
+| **[RPC Health Monitor](https://github.com/SamAlpha1/RPCHealthMonitor)** | Measures EVM JSON-RPC latency, block freshness, and endpoint availability with bounded, sanitized reports. | [Repository](https://github.com/SamAlpha1/RPCHealthMonitor) |
+
+## Recently expanded capabilities
+
+- **[CryptoPriceAlertCLI](https://github.com/SamAlpha1/CryptoPriceAlertCLI):** monitor multiple CoinGecko assets in one threshold-alert watch loop, with one JSON record per asset.
+- **[XGrowthIntelligence](https://github.com/SamAlpha1/XGrowthIntelligence):** route generated metrics and upstream snapshots into a chosen output directory without changing the default workflow.
+- **[AbstractContractLab](https://github.com/SamAlpha1/AbstractContractLab):** validates deployment configuration and verifies the connected chain ID before deployment.
+- **[GitHubTrustAuditor](https://github.com/SamAlpha1/GitHubTrustAuditor):** export repeat-audit comparisons as copy-ready Markdown or machine-readable JSON.
 
 ## Layered AI-agent security workflow
 
