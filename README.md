@@ -15,7 +15,7 @@ I build practical developer tools across **security engineering, AI-agent safety
 
 | Project | What it does | Start here |
 |---|---|---|
-| **[GitHub Trust Auditor](https://github.com/SamAlpha1/GitHubTrustAuditor)** | Defensive GitHub repository and account auditing with evidence, coverage reporting, and local repeat-audit comparisons. | [Live scanner](https://samalpha1.github.io/GitHubTrustAuditor/) · CLI · GitHub Action |
+| **[GitHub Trust Auditor](https://github.com/SamAlpha1/GitHubTrustAuditor)** | Defensive GitHub repository and account auditing with evidence, coverage reporting, and local repeat-audit comparisons. | [Live scanner](https://samalpha1.github.io/GitHubTrustAuditor/) · [CLI](https://github.com/SamAlpha1/GitHubTrustAuditor#cli) · [GitHub Action](https://github.com/SamAlpha1/GitHubTrustAuditor/blob/main/GITHUB_ACTION.md) |
 | **[ActionCage](https://github.com/SamAlpha1/ActionCage)** | Deterministic policy firewall that decides whether an AI-agent tool call is allowed, needs review, or must be denied; includes standalone policy validation for CI. | [README and demo](https://github.com/SamAlpha1/ActionCage#readme) |
 | **[ProvenanceLint](https://github.com/SamAlpha1/ProvenanceLint)** | Static security checks and integrity manifests for agent instructions, skills, and MCP configuration. | [README and demo](https://github.com/SamAlpha1/ProvenanceLint#readme) |
 | **[SideEffectMap](https://github.com/SamAlpha1/SideEffectMap)** | Deterministic before/after filesystem snapshots that reveal what a command actually changed. | [README and demo](https://github.com/SamAlpha1/SideEffectMap#readme) |
@@ -92,5 +92,6 @@ They are complementary controls, not a sandbox. Run untrusted code with OS/conta
 - **GitHub:** [SamAlpha1](https://github.com/SamAlpha1)
 - **X:** [@samalpha_](https://x.com/samalpha_)
 - **Live application:** [GitHub Trust Auditor](https://samalpha1.github.io/GitHubTrustAuditor/)
+- **Security reporting:** [Profile security policy](SECURITY.md) · [Auditor feedback and feature requests](https://github.com/SamAlpha1/GitHubTrustAuditor/issues/6)
 
 <sub>Project status, limitations, and setup instructions are documented in each repository. Stars and usage are earned through useful software and community trust—not artificial activity.</sub>
