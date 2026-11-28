@@ -50,7 +50,7 @@ They are complementary controls, not a sandbox. Run untrusted code with OS/conta
 
 ### GitHub and developer security
 - [GitHubTrustAuditor](https://github.com/SamAlpha1/GitHubTrustAuditor) — repository trust and security analysis.
-- [Activity-Archive](https://github.com/SamAlpha1/Activity-Archive) · [Activity-Archive-V2](https://github.com/SamAlpha1/Activity-Archive-V2) — public activity archive experiments.
+- [Activity-Archive](https://github.com/SamAlpha1/Activity-Archive) · [Activity-Archive-V2](https://github.com/SamAlpha1/Activity-Archive-V2) — preserved historical text archives with read-only integrity checks; not live contribution records.
 
 ### Web3 and blockchain tooling
 - [EVMContractInspector](https://github.com/SamAlpha1/EVMContractInspector) — read-only contract inspection.
