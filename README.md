@@ -65,7 +65,7 @@ They are complementary controls, not a sandbox. Run untrusted code with OS/conta
 - [CryptoNodeToolkit](https://github.com/SamAlpha1/CryptoNodeToolkit) · [NodeHealthToolkit](https://github.com/SamAlpha1/NodeHealthToolkit) · [RPCHealthMonitor](https://github.com/SamAlpha1/RPCHealthMonitor).
 - [RivalzCLI](https://github.com/SamAlpha1/RivalzCLI) — Ubuntu install and launch helper.
 - [Swiss-tronik-Proxy-Deployer](https://github.com/SamAlpha1/Swiss-tronik-Proxy-Deployer) · [Swiss-tronik-NFT-Minter](https://github.com/SamAlpha1/Swiss-tronik-NFT-Minter).
-- [SamAlpha-Base-Creator](https://github.com/SamAlpha1/SamAlpha-Base-Creator) · [XGrowthIntelligence](https://github.com/SamAlpha1/XGrowthIntelligence).
+- [SamAlpha-Base-Creator](https://github.com/SamAlpha1/SamAlpha-Base-Creator) — illustrative, non-official creator preview · [XGrowthIntelligence](https://github.com/SamAlpha1/XGrowthIntelligence).
 - [pons-media](https://github.com/SamAlpha1/pons-media) — media asset archive.
 
 ## Engineering principles
