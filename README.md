@@ -39,12 +39,15 @@ I build practical developer tools across **security engineering, AI-agent safety
 - [ArbitrageEngine](https://github.com/SamAlpha1/ArbitrageEngine) — cross-exchange spread research; dry-run only.
 - [WalletActivityReporter](https://github.com/SamAlpha1/WalletActivityReporter) — wallet activity reporting.
 - [CryptoPriceAlertCLI](https://github.com/SamAlpha1/CryptoPriceAlertCLI) — market alert CLI.
-- [EthereumFaucet](https://github.com/SamAlpha1/EthereumFaucet) · [eclipse-bridge](https://github.com/SamAlpha1/eclipse-bridge) · [sonic-transaction-runner](https://github.com/SamAlpha1/sonic-transaction-runner).
+- [EthereumFaucet](https://github.com/SamAlpha1/EthereumFaucet) · [AbstractContractLab](https://github.com/SamAlpha1/AbstractContractLab) — testnet contract experiments.
+- [eclipse-bridge](https://github.com/SamAlpha1/eclipse-bridge) · [sonic-transaction-runner](https://github.com/SamAlpha1/sonic-transaction-runner) — controlled bridge and transaction tooling.
 
 ### Infrastructure and ecosystem tools
-- [CryptoNodeToolkit](https://github.com/SamAlpha1/CryptoNodeToolkit) · [NodeHealthToolkit](https://github.com/SamAlpha1/NodeHealthToolkit) · [RivalzCLI](https://github.com/SamAlpha1/RivalzCLI).
+- [CryptoNodeToolkit](https://github.com/SamAlpha1/CryptoNodeToolkit) · [NodeHealthToolkit](https://github.com/SamAlpha1/NodeHealthToolkit) · [RPCHealthMonitor](https://github.com/SamAlpha1/RPCHealthMonitor).
+- [RivalzCLI](https://github.com/SamAlpha1/RivalzCLI) — Ubuntu install and launch helper.
 - [Swiss-tronik-Proxy-Deployer](https://github.com/SamAlpha1/Swiss-tronik-Proxy-Deployer) · [Swiss-tronik-NFT-Minter](https://github.com/SamAlpha1/Swiss-tronik-NFT-Minter).
 - [SamAlpha-Base-Creator](https://github.com/SamAlpha1/SamAlpha-Base-Creator) · [XGrowthIntelligence](https://github.com/SamAlpha1/XGrowthIntelligence).
+- [pons-media](https://github.com/SamAlpha1/pons-media) — media asset archive.
 
 ## Engineering principles
 
