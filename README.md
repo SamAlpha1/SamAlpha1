@@ -22,6 +22,25 @@ I build practical developer tools across **security engineering, AI-agent safety
 | **[EVM Contract Inspector](https://github.com/SamAlpha1/EVMContractInspector)** | Read-only EVM bytecode, proxy, and contract inspection with machine-readable output. | [Repository](https://github.com/SamAlpha1/EVMContractInspector) |
 | **[RPC Health Monitor](https://github.com/SamAlpha1/RPCHealthMonitor)** | Measures EVM JSON-RPC latency, block freshness, and endpoint availability. | [Repository](https://github.com/SamAlpha1/RPCHealthMonitor) |
 
+## Layered AI-agent security workflow
+
+The three agent-safety projects address different stages of the same workflow:
+
+```text
+Agent instructions / MCP config
+        │
+        ▼
+ProvenanceLint — inspect instruction supply-chain integrity
+        │
+        ▼
+ActionCage — allow / review / deny proposed tool calls
+        │
+        ▼
+SideEffectMap — measure filesystem changes during controlled tests
+```
+
+They are complementary controls, not a sandbox. Run untrusted code with OS/container isolation, least-privilege credentials, and network restrictions.
+
 ## Project portfolio
 
 ### AI-agent and software supply-chain security
