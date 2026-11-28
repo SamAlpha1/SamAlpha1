@@ -15,7 +15,7 @@ I build practical developer tools across **security engineering, AI-agent safety
 
 | Project | What it does | Start here |
 |---|---|---|
-| **[GitHub Trust Auditor](https://github.com/SamAlpha1/GitHubTrustAuditor)** | Defensive GitHub repository and account auditing for suspicious code, secret exposure, and wallet-security signals. | [Live scanner](https://samalpha1.github.io/GitHubTrustAuditor/) · CLI · GitHub Action |
+| **[GitHub Trust Auditor](https://github.com/SamAlpha1/GitHubTrustAuditor)** | Defensive GitHub repository and account auditing with evidence, coverage reporting, and local repeat-audit comparisons. | [Live scanner](https://samalpha1.github.io/GitHubTrustAuditor/) · CLI · GitHub Action |
 | **[ActionCage](https://github.com/SamAlpha1/ActionCage)** | Deterministic policy firewall that decides whether an AI-agent tool call is allowed, needs review, or must be denied. | [README and demo](https://github.com/SamAlpha1/ActionCage#readme) |
 | **[ProvenanceLint](https://github.com/SamAlpha1/ProvenanceLint)** | Static security checks and integrity manifests for agent instructions, skills, and MCP configuration. | [README and demo](https://github.com/SamAlpha1/ProvenanceLint#readme) |
 | **[SideEffectMap](https://github.com/SamAlpha1/SideEffectMap)** | Deterministic before/after filesystem snapshots that reveal what a command actually changed. | [README and demo](https://github.com/SamAlpha1/SideEffectMap#readme) |
